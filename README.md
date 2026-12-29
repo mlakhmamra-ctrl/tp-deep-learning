@@ -9,7 +9,7 @@ Manal Lakhmamra, cycle ingénieur IABD, EIGSI Casablanca. Module encadré par M.
 | [Atelier-LSTM](Atelier-LSTM/) | Prédiction de séries temporelles : températures de Melbourne et naissances quotidiennes | Températures : MAE 1,74 °C, RMSE 2,22 °C. Naissances : MAE 5,71, RMSE 6,90 |
 | [Atelier-Transformers](Atelier-Transformers/) | Classification de sentiments avec DistilBERT, comparaison de plusieurs réglages | Accuracy d'évaluation de 68,7 % à 82,3 % selon le réglage |
 | [TP-CNN-CIFAR10](TP-CNN-CIFAR10/) | CNN sur CIFAR-10 | Accuracy 71,19 % |
-| [TP-CNN-Classification-Dechets](TP-CNN-Classification-Dechets/) | Classification binaire d'images de déchets | |
+| [TP-CNN-Classification-Dechets](TP-CNN-Classification-Dechets/) | Classification binaire d'images de déchets | Accuracy 89,45 % (version corrigée) |
 
 ## Exécution
 
